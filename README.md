@@ -3,6 +3,14 @@
 ![Unity Version](https://img.shields.io/badge/Unity-2021.3%2B-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
+## 🚀 ¿Cómo Empezar?
+
+**¿Clonaste este proyecto desde Git?** → Lee **[GIT_SETUP.md](GIT_SETUP.md)** (5 minutos para ponerlo a funcionar)
+
+**¿Quieres crear el proyecto desde cero?** → Lee **[SETUP_UNITY.md](SETUP_UNITY.md)** o **[QUICKSTART.md](QUICKSTART.md)**
+
+---
+
 ## 📖 Descripción
 
 **p(doom)** es un juego de plataformas 2D con estilo apocalíptico donde las redes sociales se han convertido en los enemigos de la humanidad. Enfréntate a un futuro distópico donde la validación digital, el odio en línea y los algoritmos opresivos han tomado forma física para amenazar la realidad misma.
