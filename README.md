@@ -10,6 +10,7 @@
 **¿Quieres crear el proyecto desde cero?** → Lee **[SETUP_UNITY.md](SETUP_UNITY.md)** o **[QUICKSTART.md](QUICKSTART.md)**
 
 ---
+coco es un fenomeno
 
 ## 📖 Descripción
 
