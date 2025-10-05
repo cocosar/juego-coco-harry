@@ -52,6 +52,8 @@ public class UIManager : MonoBehaviour
             if (playerHealth != null)
             {
                 playerHealth.OnHealthChanged += UpdateHealthDisplay;
+                // Initialize health display immediately
+                UpdateHealthDisplay(playerHealth.GetCurrentHealth(), playerHealth.GetMaxHealth());
             }
         }
 
@@ -65,8 +67,15 @@ public class UIManager : MonoBehaviour
         // Hide all panels initially
         HideAllPanels();
         
-        // Initialize HUD
-        UpdateScore(0);
+        // Initialize HUD with current score
+        if (GameManager.Instance != null)
+        {
+            UpdateScore(GameManager.Instance.GetScore());
+        }
+        else
+        {
+            UpdateScore(0);
+        }
     }
 
     private void Update()

@@ -41,6 +41,12 @@ public class GameManager : MonoBehaviour
         }
     }
 
+    private void Start()
+    {
+        // Initialize score display
+        OnScoreChanged?.Invoke(score);
+    }
+
     private void Update()
     {
         if (currentState == GameState.Playing)
@@ -111,6 +117,7 @@ public class GameManager : MonoBehaviour
         score = 0;
         gameTime = 0f;
         collectiblesCollected = 0;
+        OnScoreChanged?.Invoke(score); // Notify UI of score reset
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
         SetGameState(GameState.Playing);
     }

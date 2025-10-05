@@ -87,11 +87,11 @@ public class PlayerHealth : MonoBehaviour
 
         if (GameManager.Instance != null)
         {
-            GameManager.Instance.PlayerDied();
+            GameManager.Instance.GameOver();
         }
 
-        // Respawn at checkpoint
-        Respawn();
+        // Disable player
+        gameObject.SetActive(false);
     }
 
     private void Respawn()
@@ -143,6 +143,11 @@ public class PlayerHealth : MonoBehaviour
     public int GetCurrentHealth()
     {
         return currentHealth;
+    }
+
+    public int GetMaxHealth()
+    {
+        return maxHealth;
     }
 
     private void OnTriggerEnter2D(Collider2D other)

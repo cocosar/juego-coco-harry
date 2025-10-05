@@ -139,7 +139,58 @@ Debug.Log("Shooting projectile!");
 - ✅ Comprueba que el script `Collectible` esté adjunto
 - ✅ Verifica que GameManager esté en la escena
 
-### 12. La UI No Se Actualiza
+### 12. Los Disparos Enemigos No Dañan al Jugador
+
+**Síntomas:**
+- Los proyectiles enemigos pasan a través del jugador sin hacer daño
+- Tocar enemigos directamente SÍ hace daño (si aplica)
+
+**Causas posibles:**
+
+#### Causa 1: Collider trigger faltante
+El jugador no tiene un collider trigger. Para que `OnTriggerEnter2D` funcione, al menos uno de los dos colliders debe ser trigger.
+
+**Solución:**
+1. Abre el prefab **Player** en `Assets/Prefabs/Player.prefab`
+2. Haz clic en **Add Component**
+3. Agrega un segundo **Box Collider 2D**
+4. Configura el nuevo collider:
+   - ✅ Marca **Is Trigger** (MUY IMPORTANTE)
+   - Ajusta el **Size** a (1, 1)
+   - Deja el **Offset** en (0, 0)
+5. Guarda el prefab
+
+**Resultado:** El jugador tendrá dos colliders:
+- Collider #1 (NO trigger): Para física - caminar sobre suelo
+- Collider #2 (SÍ trigger): Para detectar proyectiles y enemigos
+
+**⚠️ NO hagas el collider existente trigger**, o el jugador caerá a través del suelo.
+
+#### Causa 2: Layer Collision Matrix mal configurada
+El proyectil está en **Layer 9 (Projectile)** y el jugador en **Layer 6 (Player)**. Si estas capas no pueden colisionar, los proyectiles pasan de largo.
+
+**Síntoma específico:** Tocar enemigos SÍ hace daño, pero los proyectiles NO.
+
+**Solución:**
+1. Ve a **Edit > Project Settings > Physics 2D**
+2. Desplázate hasta **Layer Collision Matrix**
+3. Busca la intersección entre **Player (Layer 6)** y **Projectile (Layer 9)**
+4. ✅ Asegúrate que la casilla esté **MARCADA**
+5. Aplica los cambios
+
+**Solución rápida (temporal):**
+1. Abre el prefab **EnemyProjectile** en `Assets/Prefabs/`
+2. Cambia **Layer** de `Projectile` a `Default` (Layer 0)
+3. Guarda el prefab
+4. Prueba el juego
+
+**Verificaciones adicionales:**
+- ✅ El jugador debe tener Tag "Player"
+- ✅ El prefab EnemyProjectile debe tener un collider con "Is Trigger" marcado
+- ✅ El script `PlayerHealth` debe estar adjunto al jugador
+- ✅ El prefab EnemyProjectile debe tener `Rigidbody2D`
+
+### 13. La UI No Se Actualiza
 
 **Síntoma:** Los corazones, score, etc. no cambian.
 

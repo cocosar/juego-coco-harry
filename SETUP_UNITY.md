@@ -566,7 +566,7 @@ Algorithm Boss:
    - Size: 50x50
    - Position: Bottom-right de HUD
    ```
-TODO:
+
 6. **Pause Panel:** (Desactivado inicialmente)
    ```
    GameObject > UI > Panel
@@ -580,7 +580,7 @@ TODO:
      * Button "Main Menu" → UIManager.OnMainMenuButton()
    - Active: ✗
    ```
-TODO:
+
 7. **Game Over Panel:** (Desactivado inicialmente)
    ```
    Similar a Pause Panel
@@ -589,7 +589,7 @@ TODO:
    - Botones: Restart, Main Menu
    - Active: ✗
    ```
-TODO:
+
 8. **Victory Panel:** (Desactivado inicialmente)
    ```
    Similar estructura
@@ -631,23 +631,23 @@ TODO:
 
 ### Checklist de Testing:
 
-- [ ] Player se mueve con A/D
-- [ ] Player salta con Space
-- [ ] Doble salto funciona
-- [ ] Dash funciona con Shift (cooldown visible en UI)
-- [ ] Disparar funciona con Click Izquierdo
-- [ ] Proyectiles destruyen enemigos
-- [ ] Enemigos Liker patrullan
-- [ ] Enemigos Troll disparan cuando el player está cerca
-- [ ] Boss se mueve en patrón y dispara
-- [ ] Checkpoints se activan (cambian de color)
-- [ ] Coleccionables suman puntos y desaparecen
-- [ ] HUD muestra vida correctamente
-- [ ] Tomar daño reduce corazones
+- [X] Player se mueve con A/D
+- [X] Player salta con Space
+- [X] Doble salto funciona
+- [X] Dash funciona con Shift (cooldown visible en UI)
+- [X] Disparar funciona con Click Izquierdo
+- [X] Proyectiles destruyen enemigos
+- [X] Enemigos Liker patrullan
+- [X] Enemigos Troll disparan cuando el player está cerca
+- [X] Boss se mueve en patrón y dispara
+- [X] Checkpoints se activan (cambian de color)
+- [X] Coleccionables suman puntos y desaparecen
+- [X] HUD muestra vida correctamente
+- [X] Tomar daño reduce corazones
 - [ ] Morir respawnea en checkpoint
-- [ ] Derrotar al boss muestra pantalla de victoria
-- [ ] ESC pausa el juego
-- [ ] Todos los botones funcionan
+- [X] Derrotar al boss muestra pantalla de victoria
+- [X] ESC pausa el juego
+- [X] Todos los botones funcionan
 - [ ] Se puede volver al menú principal
 
 ## 🎨 Próximos Pasos (Opcional)
